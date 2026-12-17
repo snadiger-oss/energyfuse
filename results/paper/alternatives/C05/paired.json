@@ -1,0 +1,911 @@
+{
+  "config": {
+    "rounds": 10,
+    "window_seconds": 3.0,
+    "seed": 673,
+    "warmup_iterations": 3,
+    "max_iterations": 10000000,
+    "allow_cpu": false,
+    "rtol": 0.02,
+    "atol": 0.02
+  },
+  "complete": true,
+  "candidates": {
+    "tensorrt_graph": {
+      "trials": [
+        {
+          "kind": "timing",
+          "round_index": 0,
+          "status": "ok",
+          "elapsed_seconds": 3.8427884900011122,
+          "completed_iterations": 71871,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.3467858941730494e-05
+        },
+        {
+          "kind": "timing",
+          "round_index": 1,
+          "status": "ok",
+          "elapsed_seconds": 3.904005928983679,
+          "completed_iterations": 71871,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.43196272346799e-05
+        },
+        {
+          "kind": "timing",
+          "round_index": 2,
+          "status": "ok",
+          "elapsed_seconds": 3.9180534100160003,
+          "completed_iterations": 71871,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.4515081326487735e-05
+        },
+        {
+          "kind": "timing",
+          "round_index": 3,
+          "status": "ok",
+          "elapsed_seconds": 3.8571247219806537,
+          "completed_iterations": 71871,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.3667330661611136e-05
+        },
+        {
+          "kind": "timing",
+          "round_index": 4,
+          "status": "ok",
+          "elapsed_seconds": 3.781557565991534,
+          "completed_iterations": 71871,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.261590302057205e-05
+        },
+        {
+          "kind": "timing",
+          "round_index": 5,
+          "status": "ok",
+          "elapsed_seconds": 3.905522232002113,
+          "completed_iterations": 71871,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.434072479862689e-05
+        },
+        {
+          "kind": "timing",
+          "round_index": 6,
+          "status": "ok",
+          "elapsed_seconds": 3.8728675979946274,
+          "completed_iterations": 71871,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.388637417031386e-05
+        },
+        {
+          "kind": "timing",
+          "round_index": 7,
+          "status": "ok",
+          "elapsed_seconds": 3.8695892079849727,
+          "completed_iterations": 71871,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.38407592490013e-05
+        },
+        {
+          "kind": "timing",
+          "round_index": 8,
+          "status": "ok",
+          "elapsed_seconds": 3.8680312910000794,
+          "completed_iterations": 71871,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.381908267590655e-05
+        },
+        {
+          "kind": "timing",
+          "round_index": 9,
+          "status": "ok",
+          "elapsed_seconds": 3.854644825012656,
+          "completed_iterations": 71871,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.363282582700472e-05
+        },
+        {
+          "kind": "energy",
+          "round_index": 0,
+          "status": "ok",
+          "elapsed_seconds": 3.882839445985155,
+          "completed_iterations": 71871,
+          "energy_end_mj": 58697744260,
+          "energy_start_mj": 58697200463,
+          "energy_joules_per_execution": 0.0075662923849675115,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 1,
+          "status": "ok",
+          "elapsed_seconds": 3.9679950900026597,
+          "completed_iterations": 71871,
+          "energy_end_mj": 58699705266,
+          "energy_start_mj": 58699151234,
+          "energy_joules_per_execution": 0.007708700310278138,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 2,
+          "status": "ok",
+          "elapsed_seconds": 3.9386417909990996,
+          "completed_iterations": 71871,
+          "energy_end_mj": 58701075378,
+          "energy_start_mj": 58700526208,
+          "energy_joules_per_execution": 0.0076410513280739095,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 3,
+          "status": "ok",
+          "elapsed_seconds": 3.955142210004851,
+          "completed_iterations": 71871,
+          "energy_end_mj": 58703145131,
+          "energy_start_mj": 58702598790,
+          "energy_joules_per_execution": 0.007601689137482434,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 4,
+          "status": "ok",
+          "elapsed_seconds": 3.520723541994812,
+          "completed_iterations": 71871,
+          "energy_end_mj": 58705527740,
+          "energy_start_mj": 58705015695,
+          "energy_joules_per_execution": 0.0071245008417859775,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 5,
+          "status": "ok",
+          "elapsed_seconds": 3.895503164996626,
+          "completed_iterations": 71871,
+          "energy_end_mj": 58706918548,
+          "energy_start_mj": 58706378441,
+          "energy_joules_per_execution": 0.0075149503972394985,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 6,
+          "status": "ok",
+          "elapsed_seconds": 3.7210558989900164,
+          "completed_iterations": 71871,
+          "energy_end_mj": 58709459625,
+          "energy_start_mj": 58708926105,
+          "energy_joules_per_execution": 0.007423300079308762,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 7,
+          "status": "ok",
+          "elapsed_seconds": 3.9235081789956894,
+          "completed_iterations": 143742,
+          "energy_end_mj": 58712902502,
+          "energy_start_mj": 58712076612,
+          "energy_joules_per_execution": 0.005745641496570244,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 8,
+          "status": "ok",
+          "elapsed_seconds": 3.9286857020051684,
+          "completed_iterations": 143742,
+          "energy_end_mj": 58713704255,
+          "energy_start_mj": 58712902502,
+          "energy_joules_per_execution": 0.0055777225863004555,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 9,
+          "status": "ok",
+          "elapsed_seconds": 3.9434760279837064,
+          "completed_iterations": 143742,
+          "energy_end_mj": 58716469068,
+          "energy_start_mj": 58715651988,
+          "energy_joules_per_execution": 0.005684351129106316,
+          "seconds_per_execution": null
+        }
+      ]
+    },
+    "p00_graph": {
+      "trials": [
+        {
+          "kind": "timing",
+          "round_index": 0,
+          "status": "ok",
+          "elapsed_seconds": 4.2416841910162475,
+          "completed_iterations": 77393,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.480707804344382e-05
+        },
+        {
+          "kind": "timing",
+          "round_index": 1,
+          "status": "ok",
+          "elapsed_seconds": 4.202077952009859,
+          "completed_iterations": 77393,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.429532324641581e-05
+        },
+        {
+          "kind": "timing",
+          "round_index": 2,
+          "status": "ok",
+          "elapsed_seconds": 4.223856970987981,
+          "completed_iterations": 77393,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.4576731370898936e-05
+        },
+        {
+          "kind": "timing",
+          "round_index": 3,
+          "status": "ok",
+          "elapsed_seconds": 4.163875800004462,
+          "completed_iterations": 77393,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.38017107490918e-05
+        },
+        {
+          "kind": "timing",
+          "round_index": 4,
+          "status": "ok",
+          "elapsed_seconds": 4.180877850012621,
+          "completed_iterations": 77393,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.4021395345995385e-05
+        },
+        {
+          "kind": "timing",
+          "round_index": 5,
+          "status": "ok",
+          "elapsed_seconds": 4.201841841015266,
+          "completed_iterations": 77393,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.429227244085726e-05
+        },
+        {
+          "kind": "timing",
+          "round_index": 6,
+          "status": "ok",
+          "elapsed_seconds": 4.175430203002179,
+          "completed_iterations": 77393,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.395100594371815e-05
+        },
+        {
+          "kind": "timing",
+          "round_index": 7,
+          "status": "ok",
+          "elapsed_seconds": 4.1638364509854,
+          "completed_iterations": 77393,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.380120231785045e-05
+        },
+        {
+          "kind": "timing",
+          "round_index": 8,
+          "status": "ok",
+          "elapsed_seconds": 4.188572861981811,
+          "completed_iterations": 77393,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.412082309746115e-05
+        },
+        {
+          "kind": "timing",
+          "round_index": 9,
+          "status": "ok",
+          "elapsed_seconds": 4.176312316994881,
+          "completed_iterations": 77393,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 5.396240379614282e-05
+        },
+        {
+          "kind": "energy",
+          "round_index": 0,
+          "status": "ok",
+          "elapsed_seconds": 4.205742916994495,
+          "completed_iterations": 77393,
+          "energy_end_mj": 58696373492,
+          "energy_start_mj": 58695796291,
+          "energy_joules_per_execution": 0.007458051761787242,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 1,
+          "status": "ok",
+          "elapsed_seconds": 4.229070718982257,
+          "completed_iterations": 77393,
+          "energy_end_mj": 58698688065,
+          "energy_start_mj": 58698107622,
+          "energy_joules_per_execution": 0.007499941855206543,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 2,
+          "status": "ok",
+          "elapsed_seconds": 4.183487045986112,
+          "completed_iterations": 77393,
+          "energy_end_mj": 58701658978,
+          "energy_start_mj": 58701075378,
+          "energy_joules_per_execution": 0.007540733658082772,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 3,
+          "status": "ok",
+          "elapsed_seconds": 4.1113231719937176,
+          "completed_iterations": 77393,
+          "energy_end_mj": 58702598790,
+          "energy_start_mj": 58702030823,
+          "energy_joules_per_execution": 0.007338738645613944,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 4,
+          "status": "ok",
+          "elapsed_seconds": 4.1640417000162415,
+          "completed_iterations": 77393,
+          "energy_end_mj": 58704189443,
+          "energy_start_mj": 58703618329,
+          "energy_joules_per_execution": 0.007379401237838048,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 5,
+          "status": "ok",
+          "elapsed_seconds": 4.182975191011792,
+          "completed_iterations": 77393,
+          "energy_end_mj": 58707515568,
+          "energy_start_mj": 58706933240,
+          "energy_joules_per_execution": 0.0075242980631323245,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 6,
+          "status": "ok",
+          "elapsed_seconds": 4.172240247018635,
+          "completed_iterations": 77393,
+          "energy_end_mj": 58708926105,
+          "energy_start_mj": 58708347155,
+          "energy_joules_per_execution": 0.007480650704844108,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 7,
+          "status": "ok",
+          "elapsed_seconds": 5.208023028011667,
+          "completed_iterations": 154786,
+          "energy_end_mj": 58711210747,
+          "energy_start_mj": 58710293088,
+          "energy_joules_per_execution": 0.005928565890972052,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 8,
+          "status": "ok",
+          "elapsed_seconds": 4.266676516999723,
+          "completed_iterations": 154786,
+          "energy_end_mj": 58714539997,
+          "energy_start_mj": 58713704255,
+          "energy_joules_per_execution": 0.005399338441461113,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 9,
+          "status": "ok",
+          "elapsed_seconds": 4.238143890019273,
+          "completed_iterations": 154786,
+          "energy_end_mj": 58717746678,
+          "energy_start_mj": 58716931077,
+          "energy_joules_per_execution": 0.005269216854237463,
+          "seconds_per_execution": null
+        }
+      ]
+    },
+    "stock_max_autotune_no_cudagraphs": {
+      "trials": [
+        {
+          "kind": "timing",
+          "round_index": 0,
+          "status": "ok",
+          "elapsed_seconds": 3.9096359130053315,
+          "completed_iterations": 17807,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.00021955612472653065
+        },
+        {
+          "kind": "timing",
+          "round_index": 1,
+          "status": "ok",
+          "elapsed_seconds": 3.9036581729887985,
+          "completed_iterations": 17807,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.00021922042865102478
+        },
+        {
+          "kind": "timing",
+          "round_index": 2,
+          "status": "ok",
+          "elapsed_seconds": 3.8778281880076975,
+          "completed_iterations": 17807,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.00021776987634119713
+        },
+        {
+          "kind": "timing",
+          "round_index": 3,
+          "status": "ok",
+          "elapsed_seconds": 3.8575104710180312,
+          "completed_iterations": 17807,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.0002166288802728158
+        },
+        {
+          "kind": "timing",
+          "round_index": 4,
+          "status": "ok",
+          "elapsed_seconds": 3.855098956992151,
+          "completed_iterations": 17807,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.00021649345521380082
+        },
+        {
+          "kind": "timing",
+          "round_index": 5,
+          "status": "ok",
+          "elapsed_seconds": 3.8597262230177876,
+          "completed_iterations": 17807,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.0002167533117884982
+        },
+        {
+          "kind": "timing",
+          "round_index": 6,
+          "status": "ok",
+          "elapsed_seconds": 3.838588496990269,
+          "completed_iterations": 17807,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.00021556626590611946
+        },
+        {
+          "kind": "timing",
+          "round_index": 7,
+          "status": "ok",
+          "elapsed_seconds": 3.832595346000744,
+          "completed_iterations": 17807,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.00021522970438595743
+        },
+        {
+          "kind": "timing",
+          "round_index": 8,
+          "status": "ok",
+          "elapsed_seconds": 3.837119049014291,
+          "completed_iterations": 17807,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.00021548374510104403
+        },
+        {
+          "kind": "timing",
+          "round_index": 9,
+          "status": "ok",
+          "elapsed_seconds": 3.8234958419925533,
+          "completed_iterations": 17807,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.00021471869725347073
+        },
+        {
+          "kind": "energy",
+          "round_index": 0,
+          "status": "ok",
+          "elapsed_seconds": 3.8428090560191777,
+          "completed_iterations": 17807,
+          "energy_end_mj": 58697200463,
+          "energy_start_mj": 58696838792,
+          "energy_joules_per_execution": 0.020310608187791318,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 1,
+          "status": "ok",
+          "elapsed_seconds": 3.817832818982424,
+          "completed_iterations": 17807,
+          "energy_end_mj": 58698098726,
+          "energy_start_mj": 58697744260,
+          "energy_joules_per_execution": 0.01990599202560791,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 2,
+          "status": "ok",
+          "elapsed_seconds": 3.8696633389918134,
+          "completed_iterations": 17807,
+          "energy_end_mj": 58700526208,
+          "energy_start_mj": 58700164725,
+          "energy_joules_per_execution": 0.020300050541921716,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 3,
+          "status": "ok",
+          "elapsed_seconds": 3.8981291799864266,
+          "completed_iterations": 17807,
+          "energy_end_mj": 58702022177,
+          "energy_start_mj": 58701658978,
+          "energy_joules_per_execution": 0.02039641713932723,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 4,
+          "status": "ok",
+          "elapsed_seconds": 3.9076309239899274,
+          "completed_iterations": 17807,
+          "energy_end_mj": 58705015695,
+          "energy_start_mj": 58704654048,
+          "energy_joules_per_execution": 0.02030926040321222,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 5,
+          "status": "ok",
+          "elapsed_seconds": 3.89863523299573,
+          "completed_iterations": 17807,
+          "energy_end_mj": 58706369370,
+          "energy_start_mj": 58706004802,
+          "energy_joules_per_execution": 0.020473297018026616,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 6,
+          "status": "ok",
+          "elapsed_seconds": 3.9000026489957236,
+          "completed_iterations": 17807,
+          "energy_end_mj": 58707882486,
+          "energy_start_mj": 58707515568,
+          "energy_joules_per_execution": 0.020605267591396643,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 7,
+          "status": "ok",
+          "elapsed_seconds": 3.7064127849880606,
+          "completed_iterations": 17807,
+          "energy_end_mj": 58709823074,
+          "energy_start_mj": 58709472837,
+          "energy_joules_per_execution": 0.019668501151232663,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 8,
+          "status": "ok",
+          "elapsed_seconds": 3.8424425220000558,
+          "completed_iterations": 35614,
+          "energy_end_mj": 58715177249,
+          "energy_start_mj": 58714753357,
+          "energy_joules_per_execution": 0.011902397933396978,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 9,
+          "status": "ok",
+          "elapsed_seconds": 3.981422256998485,
+          "completed_iterations": 35614,
+          "energy_end_mj": 58718193288,
+          "energy_start_mj": 58717765395,
+          "energy_joules_per_execution": 0.012014741393833885,
+          "seconds_per_execution": null
+        }
+      ]
+    },
+    "c05_single_kernel_graph": {
+      "trials": [
+        {
+          "kind": "timing",
+          "round_index": 0,
+          "status": "ok",
+          "elapsed_seconds": 3.894468265993055,
+          "completed_iterations": 8980,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.000433682434965819
+        },
+        {
+          "kind": "timing",
+          "round_index": 1,
+          "status": "ok",
+          "elapsed_seconds": 3.8164961130241863,
+          "completed_iterations": 8980,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.0004249995671519138
+        },
+        {
+          "kind": "timing",
+          "round_index": 2,
+          "status": "ok",
+          "elapsed_seconds": 3.8151587640168145,
+          "completed_iterations": 8980,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.0004248506418726965
+        },
+        {
+          "kind": "timing",
+          "round_index": 3,
+          "status": "ok",
+          "elapsed_seconds": 3.8146820870169904,
+          "completed_iterations": 8980,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.0004247975598014466
+        },
+        {
+          "kind": "timing",
+          "round_index": 4,
+          "status": "ok",
+          "elapsed_seconds": 3.8139787200198043,
+          "completed_iterations": 8980,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.00042471923385521205
+        },
+        {
+          "kind": "timing",
+          "round_index": 5,
+          "status": "ok",
+          "elapsed_seconds": 3.821588785998756,
+          "completed_iterations": 8980,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.00042556667995531807
+        },
+        {
+          "kind": "timing",
+          "round_index": 6,
+          "status": "ok",
+          "elapsed_seconds": 3.818981482007075,
+          "completed_iterations": 8980,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.00042527633429922886
+        },
+        {
+          "kind": "timing",
+          "round_index": 7,
+          "status": "ok",
+          "elapsed_seconds": 3.8142274350102525,
+          "completed_iterations": 8980,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.0004247469304020326
+        },
+        {
+          "kind": "timing",
+          "round_index": 8,
+          "status": "ok",
+          "elapsed_seconds": 3.8301378749893047,
+          "completed_iterations": 8980,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.00042651869431952166
+        },
+        {
+          "kind": "timing",
+          "round_index": 9,
+          "status": "ok",
+          "elapsed_seconds": 3.8933715769962873,
+          "completed_iterations": 8980,
+          "energy_end_mj": null,
+          "energy_start_mj": null,
+          "energy_joules_per_execution": null,
+          "seconds_per_execution": 0.00043356030924234824
+        },
+        {
+          "kind": "energy",
+          "round_index": 0,
+          "status": "ok",
+          "elapsed_seconds": 3.8417656770034228,
+          "completed_iterations": 8980,
+          "energy_end_mj": 58696838792,
+          "energy_start_mj": 58696386566,
+          "energy_joules_per_execution": 0.05035924276169265,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 1,
+          "status": "ok",
+          "elapsed_seconds": 3.825886728009209,
+          "completed_iterations": 8980,
+          "energy_end_mj": 58699151234,
+          "energy_start_mj": 58698688065,
+          "energy_joules_per_execution": 0.05157783964365256,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 2,
+          "status": "ok",
+          "elapsed_seconds": 3.9114846599986777,
+          "completed_iterations": 8980,
+          "energy_end_mj": 58700164725,
+          "energy_start_mj": 58699705266,
+          "energy_joules_per_execution": 0.05116469933184855,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 3,
+          "status": "ok",
+          "elapsed_seconds": 3.9147807270055637,
+          "completed_iterations": 8980,
+          "energy_end_mj": 58703618329,
+          "energy_start_mj": 58703158461,
+          "energy_joules_per_execution": 0.051210244988864145,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 4,
+          "status": "ok",
+          "elapsed_seconds": 3.8248447040095925,
+          "completed_iterations": 8980,
+          "energy_end_mj": 58704654048,
+          "energy_start_mj": 58704189443,
+          "energy_joules_per_execution": 0.051737750556792875,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 5,
+          "status": "ok",
+          "elapsed_seconds": 3.9254824630043004,
+          "completed_iterations": 8980,
+          "energy_end_mj": 58706004802,
+          "energy_start_mj": 58705540698,
+          "energy_joules_per_execution": 0.051681959910913136,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 6,
+          "status": "ok",
+          "elapsed_seconds": 3.8320990200154483,
+          "completed_iterations": 8980,
+          "energy_end_mj": 58708347155,
+          "energy_start_mj": 58707882486,
+          "energy_joules_per_execution": 0.05174487750556793,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 7,
+          "status": "ok",
+          "elapsed_seconds": 3.826838156004669,
+          "completed_iterations": 8980,
+          "energy_end_mj": 58711675080,
+          "energy_start_mj": 58711210747,
+          "energy_joules_per_execution": 0.05170746102449889,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 8,
+          "status": "ok",
+          "elapsed_seconds": 3.827056467998773,
+          "completed_iterations": 8980,
+          "energy_end_mj": 58715651988,
+          "energy_start_mj": 58715188276,
+          "energy_joules_per_execution": 0.05163830734966592,
+          "seconds_per_execution": null
+        },
+        {
+          "kind": "energy",
+          "round_index": 9,
+          "status": "ok",
+          "elapsed_seconds": 3.904798725998262,
+          "completed_iterations": 8980,
+          "energy_end_mj": 58716931077,
+          "energy_start_mj": 58716469068,
+          "energy_joules_per_execution": 0.05144866369710468,
+          "seconds_per_execution": null
+        }
+      ]
+    }
+  }
+}

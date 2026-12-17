@@ -1,0 +1,6 @@
+case,energyfuse,alternative,alternative_route,median_energy_saving_pct,energy_ci_lo_pct,energy_ci_hi_pct,median_runtime_change_pct,runtime_ci_lo_pct,runtime_ci_hi_pct,energyfuse_lower_rounds,alternative_lower_rounds,ties,energyfuse_within_5_pct_of_alternative,energy_verdict
+C05,p00_graph,TensorRT,tensorrt_graph,1.37172071213381,-3.183707067539825,3.4591060896180594,0.18516771357539596,-0.07347023278017062,2.5047180272784297,6,4,0,True,inconclusive
+C05,p00_graph,torch.compile,stock_max_autotune_no_cudagraphs,63.26412614054409,56.14373475452671,64.01947167738692,-74.98765902540327,-75.1641098447559,-74.88403449082298,10,0,0,True,EnergyFuse
+C05,p00_graph,Megakernel,c05_single_kernel_graph,85.60629945398153,85.2618431134044,89.54392829939255,-87.3124627841787,-87.36239385674833,-87.22461681307824,10,0,0,True,EnergyFuse
+C12,p111_graph,TensorRT,tensorrt_graph,6.804729350245608,5.5788146658977436,8.484127629957662,0.5860188872182315,0.14576219176787308,0.8414437426786492,10,0,0,True,EnergyFuse
+C12,p111_graph,torch.compile,stock_max_autotune_no_cudagraphs,44.22849526796409,43.02624445199939,45.96481120764468,-62.112547554957615,-62.302975506636194,-61.978875035872505,10,0,0,True,EnergyFuse

@@ -1,0 +1,101 @@
+{
+  "status": "complete",
+  "case": "C05",
+  "tensorrt_id": "tensorrt_graph",
+  "planner_id": "p00_graph",
+  "medians": {
+    "tensorrt_graph": {
+      "runtime_us": 53.829920962453926,
+      "energy_mj": 7.469125238274129,
+      "timing_rounds": 10,
+      "energy_rounds": 10,
+      "within_stock_5_pct": true,
+      "within_fastest_tested_5_pct": true
+    },
+    "p00_graph": {
+      "runtime_us": 54.071109221728264,
+      "energy_mj": 7.418726499812645,
+      "timing_rounds": 10,
+      "energy_rounds": 10,
+      "within_stock_5_pct": true,
+      "within_fastest_tested_5_pct": true
+    },
+    "stock_max_autotune_no_cudagraphs": {
+      "runtime_us": 216.56116774330832,
+      "energy_mj": 20.30465547256697,
+      "timing_rounds": 10,
+      "energy_rounds": 10,
+      "within_stock_5_pct": true,
+      "within_fastest_tested_5_pct": false
+    },
+    "c05_single_kernel_graph": {
+      "runtime_us": 425.13795072557133,
+      "energy_mj": 51.608073496659244,
+      "timing_rounds": 10,
+      "energy_rounds": 10,
+      "within_stock_5_pct": false,
+      "within_fastest_tested_5_pct": false
+    }
+  },
+  "comparisons": {
+    "tensorrt_graph": {
+      "median_energy_saving_pct": 1.37172071213381,
+      "interval_energy_saving_pct": [
+        -3.183707067539825,
+        3.4591060896180594
+      ],
+      "median_runtime_change_pct": 0.18516771357539596,
+      "interval_runtime_change_pct": [
+        -0.07347023278017062,
+        2.5047180272784297
+      ],
+      "EnergyFuse_lower_rounds": 6,
+      "alternative_lower_rounds": 4,
+      "tie_lower_rounds": 0,
+      "energy_verdict": "inconclusive",
+      "energyfuse_within_5_pct_of_alternative": true
+    },
+    "stock_max_autotune_no_cudagraphs": {
+      "median_energy_saving_pct": 63.26412614054409,
+      "interval_energy_saving_pct": [
+        56.14373475452671,
+        64.01947167738692
+      ],
+      "median_runtime_change_pct": -74.98765902540327,
+      "interval_runtime_change_pct": [
+        -75.1641098447559,
+        -74.88403449082297
+      ],
+      "EnergyFuse_lower_rounds": 10,
+      "alternative_lower_rounds": 0,
+      "tie_lower_rounds": 0,
+      "energy_verdict": "EnergyFuse",
+      "energyfuse_within_5_pct_of_alternative": true
+    },
+    "c05_single_kernel_graph": {
+      "median_energy_saving_pct": 85.60629945398153,
+      "interval_energy_saving_pct": [
+        85.2618431134044,
+        89.54392829939255
+      ],
+      "median_runtime_change_pct": -87.3124627841787,
+      "interval_runtime_change_pct": [
+        -87.36239385674833,
+        -87.22461681307824
+      ],
+      "EnergyFuse_lower_rounds": 10,
+      "alternative_lower_rounds": 0,
+      "tie_lower_rounds": 0,
+      "energy_verdict": "EnergyFuse",
+      "energyfuse_within_5_pct_of_alternative": true
+    }
+  },
+  "stock_limit_us": 227.38922613047373,
+  "fastest_tested_limit_us": 56.52141701057663,
+  "engine_build": {
+    "wall_seconds": 21.946035371016478,
+    "energy_j": 1545.552,
+    "energy_start_mj": 58667338779,
+    "energy_end_mj": 58668884331
+  }
+}

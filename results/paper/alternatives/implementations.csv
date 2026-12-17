@@ -1,0 +1,8 @@
+case,workload,input_shape,dtype,implementation,route,execution,compute_kernels,median_us,median_mj,within_stock_5_pct,within_fastest_tested_5_pct,stock_limit_us,setup_seconds,timing_rounds,energy_rounds,step,evidence
+C05,gpt2_mlp/decode_b32,32 × 1 × 768,BF16,TensorRT,tensorrt_graph,explicit CUDA Graph replay,2,53.829920962453926,7.469125238274129,True,True,227.38922613047373,24.22532474299078,10,10,1125038.1,C05
+C05,gpt2_mlp/decode_b32,32 × 1 × 768,BF16,EnergyFuse,p00_graph,explicit CUDA Graph replay,2,54.071109221728264,7.418726499812645,True,True,227.38922613047373,59.53360606901697,10,10,1125038.1,C05
+C05,gpt2_mlp/decode_b32,32 × 1 × 768,BF16,torch.compile,stock_max_autotune_no_cudagraphs,ordinary launch,3,216.56116774330832,20.30465547256697,True,False,227.38922613047373,7.233865018992219,10,10,1125038.1,C05
+C05,gpt2_mlp/decode_b32,32 × 1 × 768,BF16,Megakernel,c05_single_kernel_graph,explicit CUDA Graph replay,1,425.13795072557133,51.608073496659244,False,False,227.38922613047373,1.0322869379888289,10,10,1125038.1,C05
+C12,resnet18_block/b8,8 × 64 × 56 × 56,BF16,TensorRT,tensorrt_graph,explicit CUDA Graph replay,5,103.08705688597854,30.867647842301544,True,True,287.48585324786444,7.806025918020168,10,10,1125038.2,C12
+C12,resnet18_block/b8,8 × 64 × 56 × 56,BF16,EnergyFuse,p111_graph,explicit CUDA Graph replay,10,103.66535122186687,28.8528308911523,True,True,287.48585324786444,8.795159636996686,10,10,1125038.2,C12
+C12,resnet18_block/b8,8 × 64 × 56 × 56,BF16,torch.compile,stock_max_autotune_no_cudagraphs,ordinary launch,6,273.7960507122518,51.64363557105493,True,False,287.48585324786444,35.56467569601955,10,10,1125038.2,C12

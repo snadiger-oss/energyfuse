@@ -1,0 +1,9 @@
+component,observation,shape_label,case_id,input_shape,deployed,deployment_mode,energyfuse_plan,stock_energy_reference,groups,cuts,saving_pct,verdict
+Gemma-2 sampling,Cut location changes,Batch 1,C03,"[[1, 256000]]",p01_graph,graph,p01_graph,stock_max_autotune_no_cudagraphs,"[[""softcap"", ""temperature""], [""softmax""]]","[0, 1]",74.44047245811016,Planner win
+Gemma-2 sampling,Cut location changes,Batch 8,C02,"[[8, 256000]]",p10_graph,graph,p10_graph,stock_max_autotune_no_cudagraphs,"[[""softcap""], [""temperature"", ""softmax""]]","[1, 0]",43.79655242269281,Planner win
+GPT-2 MLP,Whole to split,Decode batch 32,C05,"[[32, 1, 768]]",p00_graph,graph,p00_graph,stock_max_autotune_no_cudagraphs,"[[""c_fc"", ""act"", ""c_proj""]]","[0, 0]",57.991759730481085,Planner win
+GPT-2 MLP,Whole to split,256 tokens,C06,"[[1, 256, 768]]",p01_graph,graph,p01_graph,stock_max_autotune_no_cudagraphs,"[[""c_fc"", ""act""], [""c_proj""]]","[0, 1]",38.83168576022219,Planner win
+ResNet-18 residual block,EnergyFuse to stock,Batch 8,C12,"[[8, 64, 56, 56]]",p111_graph,graph,p111_graph,stock_max_autotune_no_cudagraphs,"[[""conv1""], [""bn1+relu""], [""conv2""], [""bn2+add+relu""]]","[1, 1, 1]",31.27746539259791,Planner win
+ResNet-18 residual block,EnergyFuse to stock,Batch 128,C13,"[[128, 64, 56, 56]]",stock_default,launch,p111_graph,stock_default,[],[],-35.946324527006276,Stock win
+SD VAE residual block,Stock to EnergyFuse,Batch 1,C16,"[[1, 512, 64, 64]]",stock_max_autotune_no_cudagraphs,launch,p010_graph,stock_max_autotune_no_cudagraphs,[],[],-7.790598856335705,Stock win
+SD VAE residual block,Stock to EnergyFuse,Batch 4,C17,"[[4, 512, 64, 64]]",p010_graph,graph,p010_graph,stock_default,"[[""norm1+silu"", ""conv1""], [""norm2+silu"", ""conv2+add""]]","[0, 1, 0]",1.4857781498239568,Planner win

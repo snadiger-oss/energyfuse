@@ -1,0 +1,17 @@
+case_id,whole_same_named_kernel_sequence,split_same_named_kernel_sequence,stock_reduce_overhead_noncopy_names_match_default,whole_vs_split_compiler_option_paths
+C01,True,True,True,configurations.csv
+C02,True,True,True,configurations.csv
+C03,True,True,True,configurations.csv
+C04,True,True,True,configurations.csv
+C05,True,True,True,configurations.csv
+C06,True,True,True,configurations.csv
+C08,True,True,True,configurations.csv
+C09,True,True,True,configurations.csv
+C10,True,True,True,configurations.csv
+C11,True,True,True,configurations.csv
+C12,True,True,True,configurations.csv
+C13,True,True,True,configurations.csv
+C14,True,True,True,configurations.csv
+C15,True,True,True,configurations.csv
+C16,True,True,True,configurations.csv
+C17,True,True,True,configurations.csv

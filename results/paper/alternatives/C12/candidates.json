@@ -1,0 +1,65 @@
+{
+  "tensorrt_graph": {
+    "mode": "graph",
+    "total_setup_seconds": 7.806025918020168,
+    "correctness": {
+      "status": "passed"
+    },
+    "profiling": {
+      "status": "observed",
+      "replay_check": "passed",
+      "kernel_launches_per_invocation": 5,
+      "kernel_names": [
+        "__myl_Move_0x2c43119a06cff18ba202ae409ded96eb",
+        "sm86_xmma_fprop_implicit_gemm_indexed_bf16bf16_bf16f32_f32_nhwckrsc_nhwc_tilesize128x64x32_stage4_warpsize2x2x1_g1_tensor16x8x16_execute_kernel_trt",
+        "__myl_CastAddMulAddCastRelu_0x0d36e32335edba684b8547431b10b16d",
+        "sm86_xmma_fprop_implicit_gemm_indexed_bf16bf16_bf16f32_f32_nhwckrsc_nhwc_tilesize128x64x32_stage4_warpsize2x2x1_g1_tensor16x8x16_execute_kernel_trt",
+        "__myl_CastAddMulAddCastAddRelu_0x6fbd43c163ae283a88c69dc7e0f84491"
+      ]
+    }
+  },
+  "p111_graph": {
+    "mode": "graph",
+    "total_setup_seconds": 8.795159636996686,
+    "correctness": {
+      "status": "passed"
+    },
+    "profiling": {
+      "status": "observed",
+      "replay_check": "passed",
+      "kernel_launches_per_invocation": 10,
+      "kernel_names": [
+        "triton_poi_fused_convolution_0",
+        "triton_poi_fused_convolution_1",
+        "void cutlass__5x_cudnn::Kernel<cutlass_tensorop_bf16_s16816fprop_optimized_bf16_128x64_32x6_nhwc_align8>(cutlass_tensorop_bf16_s16816fprop_optimized_bf16_128x64_32x6_nhwc_align8::Params)",
+        "triton_poi_fused_convolution_2",
+        "triton_poi_fused__native_batch_norm_legit_no_training_relu_0",
+        "triton_poi_fused_convolution_0",
+        "triton_poi_fused_convolution_1",
+        "void cutlass__5x_cudnn::Kernel<cutlass_tensorop_bf16_s16816fprop_optimized_bf16_128x64_32x6_nhwc_align8>(cutlass_tensorop_bf16_s16816fprop_optimized_bf16_128x64_32x6_nhwc_align8::Params)",
+        "triton_poi_fused_convolution_2",
+        "triton_poi_fused__native_batch_norm_legit_no_training_add_relu_0"
+      ]
+    }
+  },
+  "stock_max_autotune_no_cudagraphs": {
+    "mode": "launch",
+    "total_setup_seconds": 35.56467569601955,
+    "correctness": {
+      "status": "passed"
+    },
+    "profiling": {
+      "status": "observed",
+      "replay_check": "passed",
+      "kernel_launches_per_invocation": 6,
+      "kernel_names": [
+        "triton_poi_fused_convolution_0",
+        "triton_poi_fused_convolution_1",
+        "triton_tem_fused_convolution_2",
+        "triton_poi_fused__native_batch_norm_legit_no_training_relu_3",
+        "triton_poi_fused_convolution_1",
+        "triton_tem_fused__native_batch_norm_legit_no_training_add_convolution_relu_4"
+      ]
+    }
+  }
+}

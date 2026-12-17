@@ -44,3 +44,19 @@ credentials*
 
 # Local GitHub token (never commit)
 github_token.txt
+
+# Local checkpoints, compiler outputs and uncurated experiment archives
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.engine
+*.plan
+slurm-*.log
+/results/pretrained_cache/
+/results/experiments/
+/results/icml-followup/
+/results/paper-case-studies-a40/
+/results/paper-figures-standardized*/
+/results/poster_evaluation/
+/results/paper/*/*.png

@@ -1,0 +1,66 @@
+{
+  "tensorrt_graph": {
+    "mode": "graph",
+    "total_setup_seconds": 24.22532474299078,
+    "correctness": {
+      "status": "passed"
+    },
+    "profiling": {
+      "status": "observed",
+      "replay_check": "passed",
+      "kernel_launches_per_invocation": 2,
+      "kernel_names": [
+        "sm80_xmma_gemm_bf16bf16_bf16f32_f32_nn_n_tilesize64x64x64_stage4_warpsize2x2x1_tensor16x8x16_fused",
+        "sm80_xmma_gemm_bf16bf16_bf16f32_f32_tn_n_tilesize32x32x64_stage6_warpsize2x2x1_tensor16x8x16_execute_kernel_trt"
+      ]
+    }
+  },
+  "p00_graph": {
+    "mode": "graph",
+    "total_setup_seconds": 59.53360606901697,
+    "correctness": {
+      "status": "passed"
+    },
+    "profiling": {
+      "status": "observed",
+      "replay_check": "passed",
+      "kernel_launches_per_invocation": 2,
+      "kernel_names": [
+        "triton_tem_fused_add_addmm_mul_pow_tanh_view_0",
+        "triton_tem_fused_add_addmm_mul_pow_tanh_view_1"
+      ]
+    }
+  },
+  "stock_max_autotune_no_cudagraphs": {
+    "mode": "launch",
+    "total_setup_seconds": 7.233865018992219,
+    "correctness": {
+      "status": "passed"
+    },
+    "profiling": {
+      "status": "observed",
+      "replay_check": "passed",
+      "kernel_launches_per_invocation": 3,
+      "kernel_names": [
+        "triton_tem_fused_addmm_view_0",
+        "triton_poi_fused_add_mul_pow_tanh_view_1",
+        "triton_tem_fused_add_addmm_mul_pow_tanh_view_2"
+      ]
+    }
+  },
+  "c05_single_kernel_graph": {
+    "mode": "graph",
+    "total_setup_seconds": 1.0322869379888289,
+    "correctness": {
+      "status": "passed"
+    },
+    "profiling": {
+      "status": "observed",
+      "replay_check": "passed",
+      "kernel_launches_per_invocation": 1,
+      "kernel_names": [
+        "_gpt2_mlp_c05"
+      ]
+    }
+  }
+}

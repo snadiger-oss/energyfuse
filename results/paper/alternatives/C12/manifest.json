@@ -1,0 +1,39 @@
+{
+  "measurement": {
+    "rounds": 10,
+    "window_seconds": 3.0,
+    "seed": 674,
+    "warmup_iterations": 3,
+    "max_iterations": 10000000,
+    "allow_cpu": false,
+    "rtol": 0.02,
+    "atol": 0.02
+  },
+  "selected_route": "p111_graph",
+  "stock_speed_reference": "stock_max_autotune_no_cudagraphs",
+  "input_spec": {
+    "name": "resnet18_block",
+    "inputs": [
+      {
+        "name": "x",
+        "shape": [
+          8,
+          64,
+          56,
+          56
+        ],
+        "dtype": "bfloat16",
+        "layout": "contiguous"
+      }
+    ],
+    "seed": 0,
+    "rtol": 0.02,
+    "atol": 0.02
+  },
+  "input_refresh": "on_change",
+  "workload": "resnet18_block/b8",
+  "compiler_commit": "1ad4a1837999679744a1ab1b4f76a0e4e1225f2f",
+  "slurm_job_id": "1125038",
+  "slurm_step_id": "2",
+  "tensorrt": "10.16.1.11"
+}

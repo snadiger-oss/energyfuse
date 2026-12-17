@@ -1,0 +1,76 @@
+{
+  "status": "complete",
+  "case": "C12",
+  "tensorrt_id": "tensorrt_graph",
+  "planner_id": "p111_graph",
+  "medians": {
+    "tensorrt_graph": {
+      "runtime_us": 103.08705688597854,
+      "energy_mj": 30.867647842301544,
+      "timing_rounds": 10,
+      "energy_rounds": 10,
+      "within_stock_5_pct": true,
+      "within_fastest_tested_5_pct": true
+    },
+    "p111_graph": {
+      "runtime_us": 103.66535122186687,
+      "energy_mj": 28.8528308911523,
+      "timing_rounds": 10,
+      "energy_rounds": 10,
+      "within_stock_5_pct": true,
+      "within_fastest_tested_5_pct": true
+    },
+    "stock_max_autotune_no_cudagraphs": {
+      "runtime_us": 273.7960507122518,
+      "energy_mj": 51.64363557105493,
+      "timing_rounds": 10,
+      "energy_rounds": 10,
+      "within_stock_5_pct": true,
+      "within_fastest_tested_5_pct": false
+    }
+  },
+  "comparisons": {
+    "tensorrt_graph": {
+      "median_energy_saving_pct": 6.804729350245608,
+      "interval_energy_saving_pct": [
+        5.5788146658977436,
+        8.484127629957662
+      ],
+      "median_runtime_change_pct": 0.5860188872182315,
+      "interval_runtime_change_pct": [
+        0.14576219176787308,
+        0.8414437426786492
+      ],
+      "EnergyFuse_lower_rounds": 10,
+      "alternative_lower_rounds": 0,
+      "tie_lower_rounds": 0,
+      "energy_verdict": "EnergyFuse",
+      "energyfuse_within_5_pct_of_alternative": true
+    },
+    "stock_max_autotune_no_cudagraphs": {
+      "median_energy_saving_pct": 44.22849526796409,
+      "interval_energy_saving_pct": [
+        43.02624445199939,
+        45.96481120764468
+      ],
+      "median_runtime_change_pct": -62.112547554957615,
+      "interval_runtime_change_pct": [
+        -62.302975506636194,
+        -61.978875035872505
+      ],
+      "EnergyFuse_lower_rounds": 10,
+      "alternative_lower_rounds": 0,
+      "tie_lower_rounds": 0,
+      "energy_verdict": "EnergyFuse",
+      "energyfuse_within_5_pct_of_alternative": true
+    }
+  },
+  "stock_limit_us": 287.48585324786444,
+  "fastest_tested_limit_us": 108.24140973027747,
+  "engine_build": {
+    "wall_seconds": 5.133700531994691,
+    "energy_j": 396.19,
+    "energy_start_mj": 58719401305,
+    "energy_end_mj": 58719797495
+  }
+}

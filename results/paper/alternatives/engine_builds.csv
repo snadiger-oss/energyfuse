@@ -1,0 +1,3 @@
+case,engine_build_seconds,engine_build_energy_j,energy_start_mj,energy_end_mj,evidence
+C05,21.946035371016478,1545.552,58667338779,58668884331,C05/summary.json
+C12,5.133700531994691,396.19,58719401305,58719797495,C12/summary.json

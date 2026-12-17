@@ -1,0 +1,4 @@
+plan,kernel,dram_read_B,dram_write_B,regs_per_thread,allocated_shared_B_per_block,achieved_occupancy_pct
+p00_graph,triton_tem_fused_add_addmm_mul_pow_tanh_view_0,5329536,990208,44,25600,16.64
+p00_graph,triton_tem_fused_add_addmm_mul_pow_tanh_view_1,5482112,1188480,64,66560,8.32
+c05_single_kernel_graph,_gpt2_mlp_c05,11156224,215680,72,11264,8.33
