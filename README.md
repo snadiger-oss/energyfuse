@@ -9,8 +9,8 @@ Compiling an entire neural network component together can save launches while ch
 Use Python 3.11 on Linux. A shallow checkout avoids downloading historical experiment revisions. Run all commands from the repository root after cloning.
 
 ```bash
-git clone --depth 1 https://github.com/snadiger-oss/efficientfuse.git
-cd efficientfuse
+git clone --depth 1 https://github.com/snadiger-oss/energyfuse.git
+cd energyfuse
 python3.11 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
